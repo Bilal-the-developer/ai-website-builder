@@ -1,0 +1,16 @@
+{
+  "name": "ai-website-builder",
+  "version": "1.0.0",
+  "description": "Full-stack AI Website Builder SaaS demo",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "uuid": "^11.0.5"
+  }
+}
