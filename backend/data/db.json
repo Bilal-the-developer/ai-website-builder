@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "45139f2e-a8ad-4691-a3e8-2c46e5ddab56",
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "$2a$10$hom4/uBOwFujd/K8/zbDo.9JauTg.AA8tW8XlPWxodZZbjgMjlKLi",
+      "createdAt": "2026-03-06T10:02:54.148Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "57fe300a-7664-48cf-b474-8ff379db7459",
+      "userId": "demo-user",
+      "prompt": "A startup landing page",
+      "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>A startup landing page</title>\n  <style>\n    :root { color-scheme: dark; }\n    body { margin: 0; font-family: Inter, system-ui, sans-serif; background: #0f172a; color: #e2e8f0; }\n    .hero { min-height: 100vh; display: grid; place-items: center; padding: 2rem; }\n    .card { max-width: 760px; background: #111827; border: 1px solid #334155; border-radius: 18px; padding: 2rem; }\n    h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 1rem; }\n    p { line-height: 1.7; color: #cbd5e1; }\n    .pill { display: inline-block; margin-top: 1rem; background: #1d4ed8; padding: .4rem .9rem; border-radius: 9999px; font-size: .9rem; }\n  </style>\n</head>\n<body>\n  <main class=\"hero\">\n    <section class=\"card\">\n      <h1>A startup landing page</h1>\n      <p>This website was generated with the local fallback engine because no external AI API key was configured. Add OPENAI_API_KEY in your environment to get AI-generated outputs.</p>\n      <span class=\"pill\">AI Website Builder</span>\n    </section>\n  </main>\n</body>\n</html>",
+      "css": "/* Styles are embedded in HTML fallback output */",
+      "js": "// JavaScript not required for fallback output",
+      "createdAt": "2026-03-06T10:02:54.336Z"
+    }
+  ]
+}
